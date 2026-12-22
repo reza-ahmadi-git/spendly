@@ -2,7 +2,7 @@
 
 Spendly is a local-first personal finance app for tracking everyday income and expenses, understanding spending patterns, and managing category budgets without connecting a bank account.
 
-**Live demo:** []()
+**Live Demo:** [View Live App](https://spendly.ahmadireza-1791.workers.dev/)
 
 ## Screenshots
 
